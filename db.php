@@ -4,7 +4,7 @@ require_once __DIR__ . '/config.php';
 <?php
 $servername = "localhost";
 $username = "BetuelSouza";
-$password = "Betuel.300108";
+$password = "a_tua_password";
 $dbname = "charco_db";
 
 $conn = new mysqli($servername, $username, $password, $dbname);
