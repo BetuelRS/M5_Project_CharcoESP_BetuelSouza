@@ -18,9 +18,10 @@ PHP (sem framework), MySQL, HTML, CSS e JavaScript.
 ## Como correr
 
 1. Ter um servidor local com PHP e MySQL (por exemplo, XAMPP).
-2. Importar a base de dados:
+2. Criar a base de dados `charco_db` e importar as tabelas:
    ```
-   mysql -u root -p < DataBase/charco_db.sql
+   mysql -u root -p -e "CREATE DATABASE charco_db"
+   mysql -u root -p charco_db < DataBase/charco_db.sql
    ```
 3. Pôr o utilizador e a password do MySQL no `db.php`.
 4. Copiar a pasta para o `htdocs` e abrir no browser.
